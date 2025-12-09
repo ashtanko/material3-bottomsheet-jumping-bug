@@ -1,1 +1,1 @@
-![BottomSheet Jitter Bug](video/example.mp4)
+![BottomSheet Jitter Bug](video/example.gif)
